@@ -29,6 +29,12 @@ godot --headless -s tools/verify.gd
 
 可以在主场景根节点下单独放置新模型。生成器会覆写 `scenes/Campus.tscn`、生成的分区和天鹅模型，请先将手工修改另存。移动使用预计算的步行网格，编辑器里新加的碰撞体不会自动改变这张网格。要让新家具挡路，建议在相应的 Python 场景函数里创建模型并用 `block()` 指定占地，然后重建。
 
+## 从任意位置检查通行
+
+装好下节列出的 Python 依赖后，可以单独运行 `python tools/check_walk.py`。它只读取游戏实际使用的两份数据，先检查仅沿四个方向移动时所有可行走点是否连成一片，再逐一检查每个点到每个目的地的方向、终点和步数上限。这样能发现某个拐角只能斜穿、楼梯中段断路、导航路线绕圈等问题。
+
+这项检查覆盖地图按钮以外的起点。引擎中的 `verify.gd` 另外测试实际移动时每一步的距离与高度差，以及菜单和物件的交互。
+
 ## 修改建筑后重建
 
 推荐使用 Python 3.11 或更高版本和独立虚拟环境。下列命令使用 POSIX shell。
@@ -39,6 +45,7 @@ python3 -m venv .venv
 python -m pip install -r tools/requirements.txt
 python tools/site.py
 python tools/walk.py
+python tools/check_walk.py
 python tools/shadows.py
 godot --headless -s tools/bake.gd -- campus swan
 godot --headless --import
