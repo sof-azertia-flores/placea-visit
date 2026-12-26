@@ -1,0 +1,20 @@
+# Godot import cache and local export state
+.godot/
+.import/
+.export/
+export_credentials.cfg
+*.tmp
+*.log
+*.avi
+*.pck
+builds/
+scratch/
+.DS_Store
+Thumbs.db
+
+# Geometry and font tools
+tools/*.bin
+tools/__pycache__/
+__pycache__/
+*.pyc
+.venv/
