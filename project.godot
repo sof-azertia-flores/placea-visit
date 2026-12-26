@@ -1,0 +1,31 @@
+; Godot project configuration.
+config_version=5
+
+[application]
+config/name="五缺一 · 榆州大学"
+config/version="2.0.0"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+run/main_scene="res://Main.tscn"
+config/icon="res://art/icon.svg"
+
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[rendering]
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+anti_aliasing/quality/msaa_3d=1
+anti_aliasing/quality/msaa_3d.web=0
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/size.web=1024
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality.web=0
+lights_and_shadows/directional_shadow/size.mobile=2048
+environment/defaults/default_clear_color=Color(0.29, 0.48, 0.6, 1)

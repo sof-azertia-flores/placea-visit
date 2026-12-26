@@ -1,0 +1,64 @@
+[gd_scene load_steps=21 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/blocks/Lake.scn" id="Lake"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Lakeside.scn" id="Lakeside"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/WestWalk.scn" id="WestWalk"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Horizon.scn" id="Horizon"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Avenues.scn" id="Avenues"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Stadium.scn" id="Stadium"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/SportsHalls.scn" id="SportsHalls"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Residence.scn" id="Residence"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Dorm512.scn" id="Dorm512"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Library.scn" id="Library"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/EngineeringStacks.scn" id="EngineeringStacks"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/RoofGarden.scn" id="RoofGarden"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Club.scn" id="Club"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Studio.scn" id="Studio"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/DesignClass.scn" id="DesignClass"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Dining.scn" id="Dining"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Third.scn" id="Third"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Fourth.scn" id="Fourth"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/Walkway.scn" id="Walkway"]
+[ext_resource type="PackedScene" path="res://scenes/blocks/SouthGarden.scn" id="SouthGarden"]
+
+[node name="Campus" type="Node3D"]
+
+[node name="Lake" parent="." instance=ExtResource("Lake")]
+
+[node name="Lakeside" parent="." instance=ExtResource("Lakeside")]
+
+[node name="WestWalk" parent="." instance=ExtResource("WestWalk")]
+
+[node name="Horizon" parent="." instance=ExtResource("Horizon")]
+
+[node name="Avenues" parent="." instance=ExtResource("Avenues")]
+
+[node name="Stadium" parent="." instance=ExtResource("Stadium")]
+
+[node name="SportsHalls" parent="." instance=ExtResource("SportsHalls")]
+
+[node name="Residence" parent="." instance=ExtResource("Residence")]
+
+[node name="Dorm512" parent="." instance=ExtResource("Dorm512")]
+
+[node name="Library" parent="." instance=ExtResource("Library")]
+
+[node name="EngineeringStacks" parent="." instance=ExtResource("EngineeringStacks")]
+
+[node name="RoofGarden" parent="." instance=ExtResource("RoofGarden")]
+
+[node name="Club" parent="." instance=ExtResource("Club")]
+
+[node name="Studio" parent="." instance=ExtResource("Studio")]
+
+[node name="DesignClass" parent="." instance=ExtResource("DesignClass")]
+
+[node name="Dining" parent="." instance=ExtResource("Dining")]
+
+[node name="Third" parent="." instance=ExtResource("Third")]
+
+[node name="Fourth" parent="." instance=ExtResource("Fourth")]
+
+[node name="Walkway" parent="." instance=ExtResource("Walkway")]
+
+[node name="SouthGarden" parent="." instance=ExtResource("SouthGarden")]
